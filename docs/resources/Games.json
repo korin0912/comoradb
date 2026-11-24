@@ -10497,7 +10497,7 @@
       "https://cygames-edge.com/ja/where_the_seeds_fall/",
       "https://x.com/CygamesEdge",
       "https://www.youtube.com/@CygamesEdge",
-      "https://store.steampowered.com/app/4139580/%E5%B4%A9%E8%90%BD%E3%81%AE%E5%9B%BD/?l=japanese",
+      "https://store.steampowered.com/app/4139580/%E5%B4%A9%E8%90%BD%E3%81%AE%E5%9B%BD/",
       "https://store.playstation.com/ja-jp/concept/10019729/",
       "https://store-jp.nintendo.com/item/software/D70010000129703"
     ],
@@ -10526,7 +10526,7 @@
     "urls": [
       "https://x.com/raybisgames",
       "https://www.youtube.com/@raybisgames",
-      "https://store.steampowered.com/app/5427570/The_Staring_Man_%E5%87%9D%E8%A6%96%E7%94%B7/?l=japanese"
+      "https://store.steampowered.com/app/5427570/The_Staring_Man_%E5%87%9D%E8%A6%96%E7%94%B7/"
     ],
     "playListUrl": "",
     "genreIds": [
@@ -10540,12 +10540,25 @@
     "urls": [
       "https://notadog.jp",
       "https://x.com/NotaDog_stg",
-      "https://store.steampowered.com/app/4950600/HAPPY_PROPAGANDA/?l=japanese"
+      "https://store.steampowered.com/app/4950600/HAPPY_PROPAGANDA/"
     ],
     "playListUrl": "",
     "genreIds": [
       5,
       139
+    ],
+    "comment": ""
+  },
+  "845": {
+    "name": "雨降る街のホープ",
+    "urls": [
+      "https://hopeinthecitygame.com",
+      "https://x.com/LoftySkyGames",
+      "https://store.steampowered.com/app/3610790/%E9%9B%A8%E9%99%8D%E3%82%8B%E8%A1%97%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%97/"
+    ],
+    "playListUrl": "",
+    "genreIds": [
+      2
     ],
     "comment": ""
   }

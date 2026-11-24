@@ -30039,5 +30039,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2298": {
+    "name": "ある日、学校から帰ると親が消えた【雨降る街のホープ】#1",
+    "url": "https://www.youtube.com/watch?v=whboB2TrSKM",
+    "releaseDate": "2026/11/24",
+    "gameIds": [
+      845
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

@@ -30065,5 +30065,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2300": {
+    "name": "【雑談】にんにくを語る【これがコモラ】",
+    "url": "https://www.youtube.com/watch?v=j5gwsnPELNo",
+    "releaseDate": "2026/11/26",
+    "gameIds": [
+      846
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": true,
+    "comment": ""
   }
 }

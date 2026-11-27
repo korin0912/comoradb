@@ -30078,5 +30078,18 @@
     ],
     "chat": true,
     "comment": ""
+  },
+  "2301": {
+    "name": "親が失踪しても登校はする【雨降る街のホープ】#3",
+    "url": "https://www.youtube.com/watch?v=pAOwYbv3UPg",
+    "releaseDate": "2026/11/27",
+    "gameIds": [
+      845
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

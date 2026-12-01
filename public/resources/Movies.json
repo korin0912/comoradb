@@ -30107,5 +30107,19 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2303": {
+    "name": "この国ではこういう事がある！【雨降る街のホープ】#5",
+    "url": "https://www.youtube.com/watch?v=5UBoxnS0Wak",
+    "releaseDate": "2026/12/01",
+    "gameIds": [
+      845
+    ],
+    "actorIds": [
+      1,
+      7
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

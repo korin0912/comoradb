@@ -30121,5 +30121,19 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2304": {
+    "name": "希望となった少女【雨降る街のホープ】#6(終)",
+    "url": "https://www.youtube.com/watch?v=RwjrAy7_cy0",
+    "releaseDate": "2026/12/02",
+    "gameIds": [
+      845
+    ],
+    "actorIds": [
+      1,
+      7
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

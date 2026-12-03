@@ -30135,5 +30135,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2305": {
+    "name": "60秒後、僕は逝きます【60病】#1",
+    "url": "https://www.youtube.com/watch?v=zJyInQPVIpk",
+    "releaseDate": "2026/12/03",
+    "gameIds": [
+      786
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

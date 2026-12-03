@@ -3,9 +3,8 @@
     <a href="https://www.youtube.com/channel/UC5fwtXKwDpgboOud4DbjQTg" target="_blank">
       <img alt="comoradb logo" src="../../assets/images/logo.png" />
     </a>
-    <span>コモラDB</span>
+    <span>コモラDB 『コモラとチャンチョのゲーム部屋』ゲーム一覧</span>
   </h1>
-  <h3>『コモラとチャンチョのゲーム部屋』ゲーム一覧</h3>
 </template>
 
 <script>
@@ -35,13 +34,6 @@ h1 span {
   display: inline-block;
   vertical-align: middle;
   margin-left: 5px;
-  width: fit-content;
-  color: transparent;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--comora-color-pale-purple) 0 3em,
-    var(--comora-color-dirk-purple) 3em 5em
-  );
-  background-clip: text;
+  color: var(--comora-color-dirk-purple);
 }
 </style>

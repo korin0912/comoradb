@@ -30174,5 +30174,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2308": {
+    "name": "配信してるだけでこんな展開なると思わんやん【ハイシン -Haishin-】",
+    "url": "https://www.youtube.com/watch?v=hbBhpVzFVQg",
+    "releaseDate": "2026/12/08",
+    "gameIds": [
+      847
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

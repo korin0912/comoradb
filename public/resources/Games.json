@@ -10612,5 +10612,21 @@
       2
     ],
     "comment": ""
+  },
+  "850": {
+    "name": "Seven Nights Ghost 2",
+    "urls": [
+      "https://x.com/Tomodachi_ZGOK",
+      "https://www.youtube.com/@tozukugames",
+      "https://store-jp.nintendo.com/item/software/D70010000137672?srsltid=AY6E961smr3o668yrfA3zBC5TXvh4gEJzb0GaqXF_x9N8Ckif0BqKVF-",
+      "https://store.steampowered.com/app/4426010/Seven_Nights_Ghost_2/"
+    ],
+    "playListUrl": "https://www.youtube.com/playlist?list=PLW57RHFU9tdM",
+    "genreIds": [
+      2,
+      100,
+      141
+    ],
+    "comment": ""
   }
 }

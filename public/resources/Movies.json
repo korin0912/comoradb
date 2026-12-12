@@ -30226,5 +30226,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2312": {
+    "name": "幽霊の手料理【Seven Nights Ghost 2】#2",
+    "url": "https://www.youtube.com/watch?v=5Y3dfdnRrsc",
+    "releaseDate": "2026/12/12",
+    "gameIds": [
+      850
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

@@ -10628,5 +10628,17 @@
       141
     ],
     "comment": ""
+  },
+  "851": {
+    "name": "最後のエレベーター",
+    "urls": [
+      "https://tesaguridesu.com/games/fiftieth-floor/?lang=ja"
+    ],
+    "playListUrl": "",
+    "genreIds": [
+      5,
+      100
+    ],
+    "comment": ""
   }
 }

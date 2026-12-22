@@ -30317,5 +30317,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2319": {
+    "name": "【雑談】忘年会を語る【これがコモラ】",
+    "url": "https://www.youtube.com/watch?v=Ck3vvhDmSIc",
+    "releaseDate": "2026/12/22",
+    "gameIds": [
+      277
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": true,
+    "comment": ""
   }
 }

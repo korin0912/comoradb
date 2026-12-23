@@ -30330,5 +30330,18 @@
     ],
     "chat": true,
     "comment": ""
+  },
+  "2320": {
+    "name": "逆転鎌足【なら☆こい】#5",
+    "url": "https://www.youtube.com/watch?v=E7i5sylvkJo",
+    "releaseDate": "2026/12/23",
+    "gameIds": [
+      852
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

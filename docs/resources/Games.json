@@ -10667,5 +10667,19 @@
       133
     ],
     "comment": ""
+  },
+  "854": {
+    "name": "Break a Lance",
+    "urls": [
+      "https://breakalance.com",
+      "https://x.com/BreakaLance",
+      "https://store.steampowered.com/app/5797180/Break_a_Lance/"
+    ],
+    "playListUrl": "",
+    "genreIds": [
+      1,
+      6
+    ],
+    "comment": ""
   }
 }

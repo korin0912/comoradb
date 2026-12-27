@@ -10681,5 +10681,18 @@
       6
     ],
     "comment": ""
+  },
+  "855": {
+    "name": "Eternal Afternoon",
+    "urls": [
+      "https://www.youtube.com/@Klexber",
+      "https://x.com/klexber",
+      "https://store.steampowered.com/app/3924170/Eternal_Afternoon/"
+    ],
+    "playListUrl": "https://www.youtube.com/playlist?list=PLCwvZhUREzI4",
+    "genreIds": [
+      2
+    ],
+    "comment": ""
   }
 }

@@ -30395,5 +30395,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2325": {
+    "name": "避けらない運命【Eternal Afternoon】#2",
+    "url": "https://www.youtube.com/watch?v=eFNc3qkML3o",
+    "releaseDate": "2026/12/28",
+    "gameIds": [
+      855
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

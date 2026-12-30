@@ -30421,5 +30421,18 @@
     ],
     "chat": false,
     "comment": ""
+  },
+  "2327": {
+    "name": "【雑談】年末の出来事を語る【これがコモラ】",
+    "url": "https://www.youtube.com/watch?v=IRIt2Rj_lPY",
+    "releaseDate": "2026/12/30",
+    "gameIds": [
+      277
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": true,
+    "comment": ""
   }
 }

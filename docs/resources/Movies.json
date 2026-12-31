@@ -30434,5 +30434,18 @@
     ],
     "chat": true,
     "comment": ""
+  },
+  "2328": {
+    "name": "Steamリプレイ 2026を見ながら今年のゲームを振り返ろう！",
+    "url": "https://www.youtube.com/watch?v=w4lSMJ8ywLk",
+    "releaseDate": "2026/12/31",
+    "gameIds": [
+      99999
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": true,
+    "comment": ""
   }
 }

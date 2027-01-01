@@ -30447,5 +30447,18 @@
     ],
     "chat": true,
     "comment": ""
+  },
+  "2329": {
+    "name": "2027年最初にリリースされたゲームをプレイするぞ！",
+    "url": "https://www.youtube.com/watch?v=FFA5_Jo2Q6c",
+    "releaseDate": "2027/01/01",
+    "gameIds": [
+      856
+    ],
+    "actorIds": [
+      1
+    ],
+    "chat": false,
+    "comment": ""
   }
 }

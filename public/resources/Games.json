@@ -10705,5 +10705,19 @@
       5
     ],
     "comment": ""
+  },
+  "857": {
+    "name": "Virtue and a Sledgehammer",
+    "urls": [
+      "https://www.virtueandasledgehammer.com",
+      "https://x.com/Deconstructeam",
+      "https://store.steampowered.com/app/3743260/Virtue_and_a_Sledgehammer/"
+    ],
+    "playListUrl": "",
+    "genreIds": [
+      1,
+      2
+    ],
+    "comment": ""
   }
 }
